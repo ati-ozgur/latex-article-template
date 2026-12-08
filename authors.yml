@@ -5,9 +5,9 @@
 
 author:
   - name: Atilla Özgür
-    email: author1@example.com
+    email: atilla.ozgur@msu.edu.tr
     corresponding: true
-    orcid: 0000-0000-0000-0000
+    orcid: 0000-0002-8897-9350
     affiliations:
       - ref: inst1
   - name: Firstname Lastname
@@ -17,13 +17,13 @@ author:
 
 affiliations:
   - id: inst1
-    name: Organization 1
-    department: Department
-    address: Address line
-    city: Düsseldorf
-    postal-code: "40237"
-    region: Nordrhein-Westfalen
-    country: Germany
+    name: National Defense University, Military Academy 
+    department: Computer Engineering
+    address: Devlet Mah. Kara Harp Okulu Cd.
+    city: Ankara
+    postal-code: "06420"
+    region: Ankara
+    country: Türkiye
   - id: inst2
     name: Organization 2
     department: Department
