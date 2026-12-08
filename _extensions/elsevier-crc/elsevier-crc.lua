@@ -19,11 +19,7 @@ function Meta(meta)
   quarto.doc.add_format_resource("SDlogo-3p.pdf")
 
   local crc = meta["crc"] or {}
-  local lines = {
-    -- ecrc.sty sets natbib's \bibsep; define it when natbib is off (nonatbib + citeproc)
-    "\\ifdefined\\bibsep\\else\\newskip\\bibsep\\fi",
-    "\\usepackage{ecrc}",
-  }
+  local lines = { "\\usepackage{ecrc}" }
   local function add(cmd, value)
     if value ~= nil then
       table.insert(lines, "\\" .. cmd .. "{" .. value .. "}")

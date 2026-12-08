@@ -1,0 +1,15 @@
+# Older Springer journals (svjour3.cls), via the local springer-svjour3 extension.
+#   quarto render --profile springer-svjour3
+project:
+  output-dir: _output/springer-svjour3
+
+csl: csl/springer-basic-brackets.csl
+
+journal:
+  name: Journal Name # \journalname{...}
+
+format:
+  springer-svjour3-pdf:
+    keep-tex: true
+    # svjour3 options, e.g. [smallextended], [smallcondensed], [twocolumn]
+    classoption: [smallextended]

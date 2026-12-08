@@ -1,0 +1,12 @@
+# IEEE journals and conferences (IEEEtran), via the local ieee extension.
+#   quarto render --profile ieee
+project:
+  output-dir: _output/ieee
+
+csl: csl/ieee.csl
+
+format:
+  ieee-pdf:
+    keep-tex: true
+    # IEEEtran options, e.g. [journal], [conference], [journal, onecolumn, draftclsnofoot]
+    classoption: [conference, onecolumn]

@@ -1,0 +1,12 @@
+# Springer Nature journals (sn-jnl.cls), via the local springer-nature extension.
+#   quarto render --profile springer-nature
+project:
+  output-dir: _output/springer-nature
+
+csl: csl/springer-basic-brackets.csl
+
+format:
+  springer-nature-pdf:
+    keep-tex: true
+    # sn-jnl options, e.g. [pdflatex, sn-basic], [pdflatex, sn-mathphys-num], [pdflatex, sn-nature]
+    classoption: [pdflatex, sn-basic]

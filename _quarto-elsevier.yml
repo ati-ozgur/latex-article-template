@@ -10,7 +10,6 @@ format:
   elsevier-pdf:
     keep-tex: true
     cite-method: citeproc
-    classoption: [nonatbib] # natbib breaks citeproc (CSL) citations
     journal:
       name: Journal Name # shown in the footer: "Preprint submitted to <name>"
       formatting: preprint # preprint | review | doubleblind

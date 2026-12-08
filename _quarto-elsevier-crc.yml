@@ -22,7 +22,6 @@ format:
   elsevier-pdf:
     keep-tex: true
     cite-method: citeproc
-    classoption: [nonatbib] # natbib breaks citeproc (CSL) citations
     journal:
       formatting: preprint
       model: 3p # ecrc.sty ships logos for the 3p model

@@ -314,3 +314,5 @@ _output/
 /article.tex
 /ecrc.sty
 /elsarticle.cls
+/*.cls
+/*.clo

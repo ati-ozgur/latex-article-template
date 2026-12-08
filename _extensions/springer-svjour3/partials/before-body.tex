@@ -1,0 +1,33 @@
+\title{$title$}
+$if(subtitle)$
+\subtitle{$subtitle$}
+$endif$
+$if(shorttitle)$
+\titlerunning{$shorttitle$}
+$endif$
+
+\author{$for(by-author)$$by-author.name.literal$$sep$ \and $endfor$}
+
+\institute{%
+$for(by-author)$
+$by-author.name.literal$ \at
+$for(by-author.affiliations)$
+$if(it.department)$$it.department$, $endif$$it.name$$if(it.city)$, $it.city$$endif$$if(it.country)$, $it.country$$endif$$sep$ \\
+$endfor$
+$if(by-author.email)$ \\ \email{$by-author.email$}$endif$
+$sep$\and
+$endfor$
+}
+
+\date{$if(date)$$date$$else$Received: date / Accepted: date$endif$}
+
+\maketitle
+
+$if(abstract)$
+\begin{abstract}
+$abstract$
+$if(keywords)$
+\keywords{$for(keywords)$$it$$sep$ \and $endfor$}
+$endif$
+\end{abstract}
+$endif$
