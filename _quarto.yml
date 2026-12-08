@@ -1,8 +1,13 @@
 project:
   type: default
-  output-dir: _output
   render:
     - article.qmd
+
+# Journal profiles live in _quarto-<profile>.yml. Render one with:
+#   quarto render --profile <profile>
+# Without --profile, the "default" profile (plain PDF + Word preview) is used.
+profile:
+  default: default
 
 # Authors and affiliations are written once and shared by every journal profile.
 metadata-files:
@@ -14,12 +19,10 @@ bibliography:
 csl: csl/ieee.csl # numeric default; journal profiles override this
 link-citations: true
 
-# Default output (no profile). Journal profiles (_quarto-<journal>.yml) add their own formats.
-format:
-  pdf:
-    documentclass: article
-    papersize: a4
-    number-sections: true
-    keep-tex: true
-  docx:
-    number-sections: true
+# Manuscript options for LaTeX outputs (see filters/manuscript-options.lua).
+# Set to false to remove line numbers / double spacing.
+linenumbers: true
+doublespacing: true
+
+filters:
+  - filters/manuscript-options.lua

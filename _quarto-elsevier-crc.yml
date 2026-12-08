@@ -1,0 +1,31 @@
+# Elsevier CRC journals (e.g. Procedia Computer Science): elsarticle + ecrc.sty.
+#   quarto render --profile elsevier-crc
+# Uses the official Elsevier format plus the local elsevier-crc filter extension.
+project:
+  output-dir: _output/elsevier-crc
+
+csl: csl/elsevier-with-titles.csl
+
+# Values for the ecrc.sty header, logos and running heads.
+crc:
+  jid: procs # logo file <jid>logo.pdf is used if present, otherwise journal-logo-text
+  journal-logo-text: Procedia Computer Science
+  journal-name: Procedia Computer Science
+  volume: "00"
+  first-page: 1
+  running-author: "" # e.g. "A. Özgür et al."
+  dochead: "" # e.g. a conference name
+  copyright-year: 2026
+  copyright-text: Published by Elsevier Ltd.
+
+format:
+  elsevier-pdf:
+    keep-tex: true
+    cite-method: citeproc
+    classoption: [nonatbib] # natbib breaks citeproc (CSL) citations
+    journal:
+      formatting: preprint
+      model: 3p # ecrc.sty ships logos for the 3p model
+      cite-style: number
+    filters:
+      - elsevier-crc

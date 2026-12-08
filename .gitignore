@@ -312,3 +312,5 @@ _output/
 
 **/*.quarto_ipynb
 /article.tex
+/ecrc.sty
+/elsarticle.cls
