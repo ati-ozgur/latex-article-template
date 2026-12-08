@@ -31,6 +31,9 @@ keywords:
 
 <!-- To add appendices, include /sections/_appendices.qmd here (before the references). -->
 
+<!-- Acknowledgements, funding: see filters/back-matter.lua -->
+{{< include /sections/_back-matter.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}

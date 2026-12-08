@@ -28,3 +28,4 @@ doublespacing: true
 
 filters:
   - filters/manuscript-options.lua
+  - filters/back-matter.lua
