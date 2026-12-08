@@ -43,7 +43,8 @@ Output goes to `_output/<profile>/` (git-ignored):
 
 | File / folder        | What goes in it                                                |
 |----------------------|----------------------------------------------------------------|
-| `article.qmd`        | Title, abstract, keywords and the list of included sections    |
+| `article.qmd`        | Title, keywords and the list of included sections              |
+| `abstract.yml`       | Abstract (Markdown, indented under `abstract: \|`)             |
 | `authors.yml`        | Authors and affiliations ([Quarto author schema](https://quarto.org/docs/journals/authors.html)) |
 | `sections/_*.qmd`    | One file per section (introduction, methods, ...)              |
 | `tables/_*.qmd`      | Tables as Markdown pipe tables, one file per table             |

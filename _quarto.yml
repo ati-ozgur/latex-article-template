@@ -11,9 +11,10 @@ project:
 profile:
   default: default
 
-# Authors and affiliations are written once and shared by every journal profile.
+# Authors, affiliations and abstract are written once and shared by every journal profile.
 metadata-files:
   - authors.yml
+  - abstract.yml
 
 bibliography:
   - references/references.bib

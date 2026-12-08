@@ -1,0 +1,14 @@
+# Abstract of the article, shared by every journal profile.
+# Keep the text indented under `abstract: |`. Markdown works here
+# (*emphasis*, citations [@key]); separate paragraphs with an empty line.
+
+abstract: |
+  ABSTRACT HERE
+
+  This article template is created to change more easily between different journal templates.
+  Write the article once in Markdown and render it with the profile of your target journal.
+  Please check your journal's latest author guidelines; if necessary, update the class or
+  CSL files of the corresponding profile.
+
+  Use GitHub issues for bugs or change requests, enhancements.
+  According to my time, I will try to resolve them.
