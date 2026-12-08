@@ -2,6 +2,8 @@ project:
   type: default
   render:
     - article.qmd
+  # builds _output/<profile>/submission/ and <profile>-submission.zip
+  post-render: scripts/bundle-submission.py
 
 # Journal profiles live in _quarto-<profile>.yml. Render one with:
 #   quarto render --profile <profile>
