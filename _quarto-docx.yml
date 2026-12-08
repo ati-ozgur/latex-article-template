@@ -1,0 +1,14 @@
+# Generic Word manuscript (journals that accept .docx).
+#   quarto render --profile docx
+# Double spacing and line numbers come from templates/word/reference.docx.
+# For a specific journal, copy this file to _quarto-docx-<journal>.yml and point
+# reference-doc / csl at the journal's own template and citation style.
+project:
+  output-dir: _output/docx
+
+csl: csl/ieee.csl
+
+format:
+  docx:
+    reference-doc: templates/word/reference.docx
+    number-sections: true
