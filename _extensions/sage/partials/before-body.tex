@@ -1,0 +1,32 @@
+\runninghead{$if(sage.running-head)$$sage.running-head$$else$$for(by-author)$$by-author.name.family$$sep$ and $endfor$$endif$}
+
+\title{$title$}
+
+\author{$for(by-author)$$by-author.name.literal$\affilnum{$for(by-author.affiliations)$$it.number$$sep$,$endfor$}$sep$ and $endfor$}
+
+\affiliation{%
+$for(by-affiliation)$
+\affilnum{$it.number$}$if(it.department)$$it.department$, $endif$$it.name$$if(it.city)$, $it.city$$endif$$if(it.country)$, $it.country$$endif$$sep$\\
+$endfor$
+}
+
+$for(by-author)$
+$if(by-author.attributes.corresponding)$
+\corrauth{$by-author.name.literal$$for(by-author.affiliations)$, $if(it.department)$$it.department$, $endif$$it.name$$if(it.city)$, $it.city$$endif$$if(it.country)$, $it.country$$endif$$endfor$}
+$if(by-author.email)$
+\email{$by-author.email$}
+$endif$
+$endif$
+$endfor$
+
+$if(abstract)$
+\begin{abstract}
+$abstract$
+\end{abstract}
+$endif$
+
+$if(keywords)$
+\keywords{$for(keywords)$$it$$sep$, $endfor$}
+$endif$
+
+\maketitle

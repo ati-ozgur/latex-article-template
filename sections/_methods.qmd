@@ -1,0 +1,18 @@
+# Methods {#sec-methods}
+
+{{< lipsum 1 >}}
+
+While using tables, put the table in a different file like the example below,
+and include it with the `include` shortcode.
+The table label and its filename should be the same, as in @tbl-templates.
+Write tables as Markdown pipe tables so that they work in both PDF and Word outputs.
+You can use <https://www.tablesgenerator.com/markdown_tables> to generate Markdown tables
+from Excel or CSV data.
+
+{{< include /tables/_table-templates.qmd >}}
+
+{{< lipsum 1 >}}
+
+Figures are written as Markdown images with a label, see @fig-example.
+
+![Example logo](/images/latex-logo.png){#fig-example width=40%}

@@ -1,0 +1,40 @@
+---
+title: "Example title here"
+shorttitle: "Example title"
+abstract: |
+  ABSTRACT HERE
+
+  This article template is created to change more easily between different journal templates.
+  Write the article once in Markdown and render it with the profile of your target journal.
+  Please check your journal's latest author guidelines; if necessary, update the class or
+  CSL files of the corresponding profile.
+
+  Use GitHub issues for bugs or change requests, enhancements.
+  According to my time, I will try to resolve them.
+keywords:
+  - article
+  - template
+  - simple
+---
+
+{{< include /sections/_introduction.qmd >}}
+
+{{< include /sections/_related-works.qmd >}}
+
+{{< include /sections/_methods.qmd >}}
+
+{{< include /sections/_experimental-results.qmd >}}
+
+{{< include /sections/_discussion.qmd >}}
+
+{{< include /sections/_conclusion.qmd >}}
+
+<!-- To add appendices, include /sections/_appendices.qmd here (before the references). -->
+
+<!-- Acknowledgements, funding: see filters/back-matter.lua -->
+{{< include /sections/_back-matter.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

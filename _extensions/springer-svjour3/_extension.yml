@@ -1,0 +1,18 @@
+title: Springer (svjour3)
+author: Atilla Özgür
+version: 1.0.0
+quarto-required: ">=1.4.0"
+contributes:
+  formats:
+    pdf:
+      documentclass: svjour3
+      classoption: [smallextended]
+      pdf-engine: pdflatex
+      number-sections: true
+      template-partials:
+        - partials/doc-class.tex
+        - partials/title.tex
+        - partials/before-body.tex
+      format-resources:
+        - svjour3.cls
+        - svglov3.clo

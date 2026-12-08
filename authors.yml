@@ -1,0 +1,33 @@
+# Authors and affiliations, in Quarto's standard schema:
+# https://quarto.org/docs/journals/authors.html
+# Each journal profile maps these to its own LaTeX/Word author commands,
+# so you only need to edit this file.
+
+author:
+  - name: Atilla Özgür
+    email: author1@example.com
+    corresponding: true
+    orcid: 0000-0000-0000-0000
+    affiliations:
+      - ref: inst1
+  - name: Firstname Lastname
+    email: author2@example.com
+    affiliations:
+      - ref: inst2
+
+affiliations:
+  - id: inst1
+    name: Organization 1
+    department: Department
+    address: Address line
+    city: Düsseldorf
+    postal-code: "40237"
+    region: Nordrhein-Westfalen
+    country: Germany
+  - id: inst2
+    name: Organization 2
+    department: Department
+    address: Address line
+    city: CityName
+    postal-code: "00000"
+    country: Country

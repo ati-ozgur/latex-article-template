@@ -1,0 +1,17 @@
+# Elsevier journals (elsarticle), via the official quarto-journals/elsevier extension.
+#   quarto render --profile elsevier
+# Options: https://github.com/quarto-journals/elsevier#options
+project:
+  output-dir: _output/elsevier
+
+csl: csl/elsevier-with-titles.csl
+
+format:
+  elsevier-pdf:
+    keep-tex: true
+    cite-method: citeproc
+    journal:
+      name: Journal Name # shown in the footer: "Preprint submitted to <name>"
+      formatting: preprint # preprint | review | doubleblind
+      model: 3p # 1p | 3p | 5p
+      cite-style: number

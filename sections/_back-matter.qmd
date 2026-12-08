@@ -1,0 +1,8 @@
+::: {.acknowledgements}
+Acknowledgements here. We thank the anonymous reviewers for their helpful comments.
+:::
+
+::: {.funding}
+Funding statement here. This research received no specific grant from any funding agency
+in the public, commercial, or not-for-profit sectors.
+:::

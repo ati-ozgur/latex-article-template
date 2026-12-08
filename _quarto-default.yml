@@ -1,0 +1,12 @@
+# Default profile: generic PDF + Word preview, used when no --profile is given.
+project:
+  output-dir: _output/default
+
+format:
+  pdf:
+    documentclass: article
+    papersize: a4
+    number-sections: true
+    keep-tex: true
+  docx:
+    number-sections: true

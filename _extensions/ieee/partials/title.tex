@@ -1,0 +1,15 @@
+\IEEEoverridecommandlockouts
+\title{$title$}
+\author{%
+$for(by-author)$
+\IEEEauthorblockN{$by-author.name.literal$}
+\IEEEauthorblockA{%
+$for(by-author.affiliations)$
+$if(it.department)$\textit{$it.department$}\\$endif$
+\textit{$it.name$}\\
+$if(it.city)$$it.city$, $endif$$it.country$$sep$\\
+$endfor$
+$if(by-author.email)$\\ $by-author.email$$endif$}
+$sep$\and
+$endfor$
+}

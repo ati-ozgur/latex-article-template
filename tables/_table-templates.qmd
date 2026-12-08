@@ -1,0 +1,9 @@
+| Template Name     | Journal Group             | Link |
+|:------------------|:--------------------------|:-----|
+| Standard          | standard article template |      |
+| IEEE Transactions | IEEE                      |      |
+| Elsevier Journals | Elsevier                  |      |
+| Springer Nature   | Springer                  |      |
+| Sage              | Sage                      |      |
+
+: Journal Templates and Links {#tbl-templates}

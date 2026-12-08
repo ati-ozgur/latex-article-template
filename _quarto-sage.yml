@@ -1,0 +1,16 @@
+# Sage journals (sagej.cls), via the local sage extension.
+#   quarto render --profile sage
+project:
+  output-dir: _output/sage
+
+csl: csl/sage-vancouver.csl
+
+sage:
+  running-head: "" # empty: author surnames, e.g. "Özgür and Lastname"
+  volume-year: "" # empty: current year
+
+format:
+  sage-pdf:
+    keep-tex: true
+    # sagej options: trim size (Royal, Crown, Medium, ...), sagev | sageh | sageapa, times, doublespace
+    classoption: [Royal, sagev, times]

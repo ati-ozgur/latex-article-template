@@ -303,5 +303,16 @@ TSWLatexianTemp*
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
 
+## Quarto
 /.quarto/
+_output/
+*_files/
+*.docx
+!templates/word/*.docx
+
 **/*.quarto_ipynb
+/article.tex
+/ecrc.sty
+/elsarticle.cls
+/*.cls
+/*.clo

@@ -1,0 +1,7 @@
+title: Elsevier CRC (ecrc.sty) add-on
+author: Atilla Özgür
+version: 1.0.0
+quarto-required: ">=1.4.0"
+contributes:
+  filters:
+    - elsevier-crc.lua
