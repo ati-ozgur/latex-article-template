@@ -1,0 +1,56 @@
+name: Render article
+
+# Run from the Actions tab: "Render article" -> "Run workflow" -> pick a profile.
+# Renders only that profile and uploads the PDF/DOCX and the submission zip.
+# To add a journal: create _quarto-<name>.yml and add <name> to the options below.
+
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Journal profile to render
+        required: true
+        type: choice
+        default: elsevier
+        options:
+          - elsevier
+          - elsevier-crc
+          - springer-nature
+          - springer-svjour3
+          - ieee
+          - sage
+          - docx
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    env:
+      PROFILE: ${{ inputs.profile }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto (with TinyTeX for PDF profiles)
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9 # version the profiles were tested with
+          tinytex: ${{ inputs.profile != 'docx' }}
+
+      - name: Render profile
+        run: quarto render --profile "$PROFILE"
+
+      - name: Artifact name
+        id: meta
+        run: echo "name=${PROFILE}-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload document and submission zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.meta.outputs.name }}
+          if-no-files-found: error
+          path: |
+            _output/${{ inputs.profile }}/article.pdf
+            _output/${{ inputs.profile }}/article.docx
+            _output/${{ inputs.profile }}/${{ inputs.profile }}-submission.zip
