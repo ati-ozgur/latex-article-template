@@ -1,0 +1,25 @@
+project:
+  type: default
+  output-dir: _output
+  render:
+    - article.qmd
+
+# Authors and affiliations are written once and shared by every journal profile.
+metadata-files:
+  - authors.yml
+
+bibliography:
+  - references/references.bib
+  - references/helpful-references.bib
+csl: csl/ieee.csl # numeric default; journal profiles override this
+link-citations: true
+
+# Default output (no profile). Journal profiles (_quarto-<journal>.yml) add their own formats.
+format:
+  pdf:
+    documentclass: article
+    papersize: a4
+    number-sections: true
+    keep-tex: true
+  docx:
+    number-sections: true

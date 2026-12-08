@@ -1,0 +1,6 @@
+# Related Works {#sec-related-works}
+
+Özgür et al. [@ozgur2021review] reviewed 90 articles.
+@tbl-related-works summarizes the related works.
+
+{{< include /tables/_table-related-works.qmd >}}

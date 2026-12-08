@@ -1,0 +1,23 @@
+# Introduction {#sec-introduction}
+
+We suggest to follow the CARS model of Swales [@Swales2014Create] in introductions.
+See more information in the `references` folder of the GitHub repository.
+
+- **Move 1:** Establishing a Territory
+  - **Step 1:** Claiming Centrality
+  - **Step 2:** Making Topic Generalizations
+  - **Step 3:** Reviewing Previous Items of Research.
+    I prefer this part to be a short one.
+    I only reference important research here and include a more comprehensive separate related work section in my articles.
+    If possible cite from the target journal in this part.
+- **Move 2:** Establishing a Niche
+  - **Way 1:** Counter-claiming
+  - **Way 2:** Indicating a Gap
+  - **Way 3:** Question-raising
+  - **Way 4:** Continuing a Tradition
+- **Move 3:** Occupying a Niche.
+  Steps (1A or 1B) are almost always present, but other steps could be skipped.
+  - **Step 1A:** Outlining Purposes
+  - **Step 1B:** Announcing Present Research
+  - **Step 2:** Announcing Principal Findings
+  - **Step 3:** Indicating the Structure of the Research Article

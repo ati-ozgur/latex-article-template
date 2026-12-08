@@ -1,0 +1,6 @@
+| Reference                    | Year | Feature 1 | Feature 2 |
+|:-----------------------------|:-----|:----------|:----------|
+| Özgür et al. [@ozgur2021review] | 2021 |           |           |
+|                              |      |           |           |
+
+: Related Works {#tbl-related-works}

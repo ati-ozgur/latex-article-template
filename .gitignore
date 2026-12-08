@@ -302,3 +302,13 @@ TSWLatexianTemp*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+## Quarto
+/.quarto/
+_output/
+*_files/
+*.docx
+!templates/word/*.docx
+
+**/*.quarto_ipynb
+/article.tex
