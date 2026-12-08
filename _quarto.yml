@@ -17,6 +17,7 @@ metadata-files:
 
 bibliography:
   - references/references.bib
+  - references/target-journal.bib
   - references/helpful-references.bib
 csl: csl/ieee.csl # numeric default; journal profiles override this
 link-citations: true

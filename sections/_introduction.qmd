@@ -19,5 +19,11 @@ See more information in the `references` folder of the GitHub repository.
   Steps (1A or 1B) are almost always present, but other steps could be skipped.
   - **Step 1A:** Outlining Purposes
   - **Step 1B:** Announcing Present Research
+
+It is good practice to cite your target journal in present research.
+For example @Dalkilic2025 did XYZ.
+Citing at least 3-5 recent articles (last 5 years) from your target journal prevents desk reject from most journals.
+
+
   - **Step 2:** Announcing Principal Findings
   - **Step 3:** Indicating the Structure of the Research Article
